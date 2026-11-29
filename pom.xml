@@ -18,6 +18,11 @@
   <description>The parent of the *-persistence projects of Jakarta Persistence Applied</description>
   <url>https://github.com/jinahya/${project.artifactId}</url>
   <inceptionYear>2026</inceptionYear>
+  <!-- the copyright owner too: license-maven-plugin takes the file headers' owner from it (organizationName) -->
+  <organization>
+    <name>Jinahya</name>
+    <url>https://github.com/jinahya</url>
+  </organization>
 
   <licenses>
     <license>
@@ -364,6 +369,26 @@
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>license-maven-plugin</artifactId>
           <version>2.7.1</version>
+          <configuration>
+            <!-- what update-file-header writes, with organization/name as the owner -->
+            <licenseName>apache_v2</licenseName>
+            <!-- a header's copyright line follows organization/name and the years, so a change of either reaches the
+                 headers on the next update-file-header -->
+            <canUpdateCopyright>true</canUpdateCopyright>
+            <!-- no trailing space on a header line: a blank line of a header ends at its comment marker, as an editor
+                 trims it, so update-file-header and an editor do not undo each other -->
+            <trimHeaderLine>true</trimHeaderLine>
+            <!-- src alone: by default the plugin also walks target/generated-sources, and would put a header on every
+                 generated class, which the next build throws away -->
+            <roots>
+              <root>src</root>
+            </roots>
+            <!-- JSON takes no comment -->
+            <excludes>
+              <exclude>**/*.json</exclude>
+            </excludes>
+            <!-- a project picks its own .sql header style (extraExtensions), for its database's comments -->
+          </configuration>
         </plugin>
         <plugin>
           <groupId>org.codehaus.mojo</groupId>

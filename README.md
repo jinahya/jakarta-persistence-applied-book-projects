@@ -3,7 +3,7 @@
 The projects of *Jakarta Persistence Applied*, each a git submodule, at the commits the book is written against.
 The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, and the Docker images of the sample
 databases, `*-docker`, are not here: the `-data` projects, with their parent POM, are in
-[`jakarta-persistence-applied-book-data-projects`](https://github.com/jinahya/jakarta-persistence-applied-book-data-projects),
+[`jakarta-persistence-applied-book-projects-data`](https://github.com/jinahya/jakarta-persistence-applied-book-projects-data),
 and the images are repositories of their own.
 
 | Project | What |

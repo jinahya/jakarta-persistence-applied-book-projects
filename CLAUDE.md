@@ -141,7 +141,7 @@ which each project's root `pom.xml` adds as a test source with `build-helper-mav
 
 ## Shared files
 
-- **The projects share one `.gitignore` and one `.idea/codeStyles`.** Every submodule here (and the `-data` projects, in `jakarta-persistence-applied-book-data-projects`) has the
+- **The projects share one `.gitignore` and one `.idea/codeStyles`.** Every submodule here (and the `-data` projects, in `jakarta-persistence-applied-book-projects-data`) has the
   same `.gitignore`, which ignores `.idea/*` but keeps `!.idea/codeStyles/`; what a single project needs goes at its
   end, under "This project". Every submodule tracks the same plain `.idea/codeStyles/Project.xml` and
   `codeStyleConfig.xml`.
@@ -160,4 +160,5 @@ of the book's repository (`../`), beside `_alignment.py`, where the skills run, 
 | `EXERCISES_PROGRESS.asciidoc` | the progress of the exercises (empty so far) |
 | `SUBMODULE_RELEASE.asciidoc` | releasing and deploying a submodule (`/release`, `/deploy-undeployed`) |
 | `PERSISTENCE_PROVIDERS.asciidoc`, `JAKARTA_PERSISTENCE.asciidoc` | what the specification says and what the providers do |
-| `HIBERNATE_PROCESSOR.asciidoc`, `SQL_SERVER_SAMPLES.asciidoc` | notes on one question each |
+| `ATTRIBUTE_MAPPINGS.asciidoc`, `COLUMN_TYPES.asciidoc` | each project's column types and attribute mappings, a section per project |
+| `HIBERNATE_PROCESSOR.asciidoc`, `SQL_SERVER_*.asciidoc`, `MYSQL_SAKILA_UNIQUE.md`, `ORACLE_INSTALLING_BY_HAND.md` | notes on one question each |
