@@ -22,8 +22,8 @@ hold here. A project's own `CLAUDE.md` wins over this file for that project.
 ## Layout
 
 ```
-projects/                                     pom.xml: jakarta-persistence-applied-parent, the parent POM of
-│                                             the -persistence projects (not Db2's); -Pall builds all six
+projects/                                     pom.xml: jakarta-persistence-applied-book-projects, the parent POM of
+│                                             every -persistence project; -Pall builds all six
 ├── db2-sample-database-persistence           IBM Db2
 ├── heads-of-governments-persistence          SQLite
 ├── mysql-sakila-persistence                  MySQL
@@ -141,7 +141,7 @@ which each project's root `pom.xml` adds as a test source with `build-helper-mav
 
 ## Shared files
 
-- **The projects share one `.gitignore` and one `.idea/codeStyles`.** Every submodule here (and the `-data` projects, under the book's `_data/`) has the
+- **The projects share one `.gitignore` and one `.idea/codeStyles`.** Every submodule here (and the `-data` projects, in `jakarta-persistence-applied-book-data-projects`) has the
   same `.gitignore`, which ignores `.idea/*` but keeps `!.idea/codeStyles/`; what a single project needs goes at its
   end, under "This project". Every submodule tracks the same plain `.idea/codeStyles/Project.xml` and
   `codeStyleConfig.xml`.

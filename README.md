@@ -1,9 +1,10 @@
 # jakarta-persistence-applied-book-projects
 
 The projects of *Jakarta Persistence Applied*, each a git submodule, at the commits the book is written against.
-The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, their parent POM,
-`jakarta-persistence-applied-data-parent`, and the Docker images of the sample databases, `*-docker`, are not here:
-each is a repository of its own, under `jinahya` on GitHub.
+The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, and the Docker images of the sample
+databases, `*-docker`, are not here: the `-data` projects, with their parent POM, are in
+[`jakarta-persistence-applied-book-data-projects`](https://github.com/jinahya/jakarta-persistence-applied-book-data-projects),
+and the images are repositories of their own.
 
 | Project | What |
 |---|---|
@@ -16,8 +17,8 @@ each is a repository of its own, under `jinahya` on GitHub.
 
 ## The parent POM
 
-`pom.xml`, at the top of this repository, is `io.github.jinahya:jakarta-persistence-applied-parent`, the parent of the
-`*-persistence` projects but `db2-sample-database-persistence`, which is on `io.github.jinahya:jinahya-parent`.
+`pom.xml`, at the top of this repository, is `io.github.jinahya:jakarta-persistence-applied-book-projects`, the parent of
+every `*-persistence` project here.
 It holds what every project shares, and nothing a single one of them needs alone.
 
 - **Properties:** the compiler releases (21 for main, 25 for test), the `persistence.*` properties the test

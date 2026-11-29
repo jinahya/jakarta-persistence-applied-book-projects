@@ -7,12 +7,10 @@
     <artifactId>jinahya-parent</artifactId>
     <!-- https://central.sonatype.com/artifact/io.github.jinahya/jinahya-parent/versions -->
     <version>1.1.4</version>
-    <!-- from the repository; ../pom.xml is the book's own -->
-    <relativePath/>
   </parent>
 
   <groupId>io.github.jinahya</groupId>
-  <artifactId>jakarta-persistence-applied-parent</artifactId>
+  <artifactId>jakarta-persistence-applied-book-projects</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <packaging>pom</packaging>
 
@@ -476,9 +474,8 @@
 
   <profiles>
     <!-- Builds the -persistence projects in one reactor, after this parent: ./mvnw -Pall install. Without it, this POM
-         builds alone, so a clone without its submodules (cloned without recursing) still installs the parent. The children find
-         this POM at their default relativePath, ../pom.xml, so a clone with its submodules needs no install first.
-         db2-sample-database-persistence is on jinahya-parent, not on this POM, and is built here all the same. -->
+         builds alone, so a clone without its submodules still installs the parent. The children find this POM
+         at their default relativePath, ../pom.xml, so a clone with its submodules needs no install first. -->
     <profile>
       <id>all</id>
       <modules>
