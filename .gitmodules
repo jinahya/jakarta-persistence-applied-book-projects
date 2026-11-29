@@ -75,7 +75,7 @@
 	url = https://github.com/jinahya/jakarta-persistence-applied-parent.git
 	branch = develop
 [submodule "jakarta-persistence-applied-data-parent"]
-	path = jakarta-persistence-applied-data-parent
+	path = _data/jakarta-persistence-applied-data-parent
 	url = https://github.com/jinahya/jakarta-persistence-applied-data-parent.git
 	branch = develop
 [submodule "_data/db2-sample-database-spring-data"]

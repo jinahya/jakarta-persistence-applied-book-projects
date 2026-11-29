@@ -1,8 +1,9 @@
 # jakarta-persistence-applied-book-projects
 
 The projects of *Jakarta Persistence Applied*, each a git submodule, at the commits the book is written against.
-The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, are under `_data/`; the Docker images
-of the sample databases, `*-docker`, are under `_docker/`; the others are at the top.
+The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, and their parent POM,
+`jakarta-persistence-applied-data-parent`, are under `_data/`; the Docker images of the sample databases, `*-docker`,
+are under `_docker/`; the others are at the top.
 
 | Project | What |
 |---|---|
