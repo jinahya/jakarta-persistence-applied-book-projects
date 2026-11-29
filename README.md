@@ -1,9 +1,9 @@
 # jakarta-persistence-applied-book-projects
 
 The projects of *Jakarta Persistence Applied*, each a git submodule, at the commits the book is written against.
-The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, and their parent POM,
-`jakarta-persistence-applied-data-parent`, are under `_data/`; the Docker images of the sample databases, `*-docker`,
-are under `_docker/`; the others are at the top.
+The Jakarta Data and Spring Data projects, `*-jakarta-data` and `*-spring-data`, their parent POM,
+`jakarta-persistence-applied-data-parent`, and the Docker images of the sample databases, `*-docker`, are not here:
+each is a repository of its own, listed below.
 
 | Project | What |
 |---|---|
@@ -13,7 +13,6 @@ are under `_docker/`; the others are at the top.
 | [`heads-of-governments-jakarta-data`](https://github.com/jinahya/heads-of-governments-jakarta-data) | Jakarta Data, on the heads-of-governments database |
 | [`heads-of-governments-persistence`](https://github.com/jinahya/heads-of-governments-persistence) | Jakarta Persistence mappings of a small SQLite database of heads of government |
 | [`heads-of-governments-spring-data`](https://github.com/jinahya/heads-of-governments-spring-data) | Spring Data, on the heads-of-governments database |
-| [`jakarta-persistence-applied-parent`](https://github.com/jinahya/jakarta-persistence-applied-parent) | The parent POM of the `*-persistence` projects: the versions and plugins they share |
 | [`jakarta-persistence-applied-data-parent`](https://github.com/jinahya/jakarta-persistence-applied-data-parent) | The parent POM of the `*-jakarta-data` and `*-spring-data` projects: the versions and plugins they share, no platform |
 | [`mysql-sakila-jakarta-data`](https://github.com/jinahya/mysql-sakila-jakarta-data) | Jakarta Data, on the Sakila sample database |
 | [`mysql-sakila-persistence`](https://github.com/jinahya/mysql-sakila-persistence) | Jakarta Persistence mappings of the MySQL Sakila sample database |
@@ -29,6 +28,41 @@ are under `_docker/`; the others are at the top.
 | [`sqlserver-samples-persistence`](https://github.com/jinahya/sqlserver-samples-persistence) | Jakarta Persistence mappings of the Microsoft SQL Server sample databases |
 | [`sqlserver-samples-spring-data`](https://github.com/jinahya/sqlserver-samples-spring-data) | Spring Data, on the SQL Server sample databases |
 | [`sql-server-samples-docker`](https://github.com/jinahya/sql-server-samples-docker) | Docker images of SQL Server, one per version and sample database, with the database loaded on first start |
+
+## The parent POM
+
+`pom.xml`, at the top of this repository, is `io.github.jinahya:jakarta-persistence-applied-parent`, the parent of the
+`*-persistence` projects but `db2-sample-database-persistence`, which is on `io.github.jinahya:jinahya-parent`.
+It holds what every project shares, and nothing a single one of them needs alone.
+
+- **Properties:** the compiler releases (21 for main, 25 for test), the `persistence.*` properties the test
+  `persistence.xml` files read, the metamodel generator, the surefire and failsafe versions.
+- **`dependencyManagement`:** the bills of materials (`jakarta.jakartaee-bom`, `jinahyaee-bom-11`, `junit-bom`,
+  `mockito-bom`, `slf4j-bom`, `jackson-bom`), the Jakarta EE 11 providers and implementations (not the JAXB runtime,
+  which is Hibernate ORM's), the JDBC drivers, and the test libraries.
+- **`pluginManagement`:** the plugin versions, with the JaCoCo executions and the failsafe configuration every project
+  uses. The failsafe executions stay in each project's `failsafe` profile, so that no integration test runs without it.
+- **`build/plugins`:** the enforcer rules: dependency convergence, Java 25, Maven 3.6.3, and existing profile ids.
+
+A project keeps in its own POM what is its own: its provider and generation profiles, its `failsafe` profile, the
+libraries only it uses (jOOQ, geolatte, bit-io, ...), and the configuration of the plugins it runs.
+
+A project finds the parent at its default `relativePath`, `../pom.xml`, so a clone with its submodules builds a
+project without installing the parent first.
+A project cloned alone takes the parent from the local repository; install it from a clone of this repository:
+
+```shell
+$ ./mvnw install
+```
+
+The profile `all` builds the parent and the six `*-persistence` projects in one reactor:
+
+```shell
+$ ./mvnw -Pall install
+```
+
+The parent was a repository of its own,
+[`jakarta-persistence-applied-parent`](https://github.com/jinahya/jakarta-persistence-applied-parent), until `38a83b9`.
 
 ## Companion chapters
 

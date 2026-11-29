@@ -1,14 +1,6 @@
-[submodule "heads-of-governments-jakarta-data"]
-	path = _data/heads-of-governments-jakarta-data
-	url = https://github.com/jinahya/heads-of-governments-jakarta-data.git
-	branch = develop
 [submodule "heads-of-governments-persistence"]
 	path = heads-of-governments-persistence
 	url = https://github.com/jinahya/heads-of-governments-persistence.git
-	branch = develop
-[submodule "heads-of-governments-spring-data"]
-	path = _data/heads-of-governments-spring-data
-	url = https://github.com/jinahya/heads-of-governments-spring-data.git
 	branch = develop
 [submodule "mysql-sakila-persistence"]
 	path = mysql-sakila-persistence
@@ -26,63 +18,7 @@
 	path = sqlserver-samples-persistence
 	url = https://github.com/jinahya/sqlserver-samples-persistence.git
 	branch = develop
-[submodule "mysql-sakila-jakarta-data"]
-	path = _data/mysql-sakila-jakarta-data
-	url = https://github.com/jinahya/mysql-sakila-jakarta-data.git
-	branch = develop
-[submodule "mysql-sakila-spring-data"]
-	path = _data/mysql-sakila-spring-data
-	url = https://github.com/jinahya/mysql-sakila-spring-data.git
-	branch = develop
-[submodule "oracle-sample-schemas-jakarta-data"]
-	path = _data/oracle-sample-schemas-jakarta-data
-	url = https://github.com/jinahya/oracle-sample-schemas-jakarta-data.git
-	branch = develop
-[submodule "sqlserver-samples-jakarta-data"]
-	path = _data/sqlserver-samples-jakarta-data
-	url = https://github.com/jinahya/sqlserver-samples-jakarta-data.git
-	branch = develop
-[submodule "sqlserver-samples-spring-data"]
-	path = _data/sqlserver-samples-spring-data
-	url = https://github.com/jinahya/sqlserver-samples-spring-data.git
-	branch = develop
-[submodule "oracle-sample-schemas-spring-data"]
-	path = _data/oracle-sample-schemas-spring-data
-	url = https://github.com/jinahya/oracle-sample-schemas-spring-data.git
-	branch = develop
-[submodule "postgresql-demodb-jakarta-data"]
-	path = _data/postgresql-demodb-jakarta-data
-	url = https://github.com/jinahya/postgresql-demodb-jakarta-data.git
-	branch = develop
-[submodule "postgresql-demodb-spring-data"]
-	path = _data/postgresql-demodb-spring-data
-	url = https://github.com/jinahya/postgresql-demodb-spring-data.git
-	branch = develop
 [submodule "db2-sample-database-persistence"]
 	path = db2-sample-database-persistence
 	url = https://github.com/jinahya/db2-sample-database-persistence.git
 	branch = main
-[submodule "docker/postgresql-demodb-docker"]
-	path = _docker/postgresql-demodb-docker
-	url = https://github.com/jinahya/postgresql-demodb-docker.git
-	branch = develop
-[submodule "docker/sql-server-samples-docker"]
-	path = _docker/sql-server-samples-docker
-	url = https://github.com/jinahya/sql-server-samples-docker.git
-	branch = develop
-[submodule "jakarta-persistence-applied-parent"]
-	path = jakarta-persistence-applied-parent
-	url = https://github.com/jinahya/jakarta-persistence-applied-parent.git
-	branch = develop
-[submodule "jakarta-persistence-applied-data-parent"]
-	path = _data/jakarta-persistence-applied-data-parent
-	url = https://github.com/jinahya/jakarta-persistence-applied-data-parent.git
-	branch = develop
-[submodule "_data/db2-sample-database-spring-data"]
-	path = _data/db2-sample-database-spring-data
-	url = https://github.com/jinahya/db2-sample-database-spring-data.git
-	branch = develop
-[submodule "_data/db2-sample-database-jakarta-data"]
-	path = _data/db2-sample-database-jakarta-data
-	url = https://github.com/jinahya/db2-sample-database-jakarta-data.git
-	branch = develop
