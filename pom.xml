@@ -23,7 +23,6 @@
     <name>Jinahya</name>
     <url>https://github.com/jinahya</url>
   </organization>
-
   <licenses>
     <license>
       <name>Apache-2.0</name>
@@ -435,7 +434,6 @@
         </plugin>
       </plugins>
     </pluginManagement>
-
     <plugins>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
