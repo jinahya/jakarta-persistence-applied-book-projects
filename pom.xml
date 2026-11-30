@@ -504,6 +504,7 @@
       <modules>
         <module>db2-sample-database-persistence</module>
         <module>heads-of-governments-persistence</module>
+        <module>imdb-non-commercial-datasets-persistence</module>
         <module>mysql-sakila-persistence</module>
         <module>oracle-sample-schemas-persistence</module>
         <module>postgresql-demodb-persistence</module>

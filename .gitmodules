@@ -22,3 +22,7 @@
 	path = db2-sample-database-persistence
 	url = https://github.com/jinahya/db2-sample-database-persistence.git
 	branch = main
+[submodule "imdb-non-commercial-datasets-persistence"]
+	path = imdb-non-commercial-datasets-persistence
+	url = https://github.com/jinahya/imdb-non-commercial-datasets-persistence.git
+	branch = develop

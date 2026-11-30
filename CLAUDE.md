@@ -23,9 +23,10 @@ hold here. A project's own `CLAUDE.md` wins over this file for that project.
 
 ```
 projects/                                     pom.xml: jakarta-persistence-applied-book-projects, the parent POM of
-│                                             every -persistence project; -Pall builds all six
+│                                             every -persistence project; -Pall builds all seven
 ├── db2-sample-database-persistence           IBM Db2
 ├── heads-of-governments-persistence          SQLite
+├── imdb-non-commercial-datasets-persistence  SQLite; IMDb's data, built by each reader, never committed
 ├── mysql-sakila-persistence                  MySQL
 ├── oracle-sample-schemas-persistence         Oracle; a module per schema: -co, -hr, -sh (and -common)
 ├── postgresql-demodb-persistence             PostgreSQL
@@ -50,7 +51,8 @@ say).
 - `*_PersistenceIT` runs under failsafe, only with `-Pfailsafe`, on the `it` unit, against the installed database.
 
 Persistence units are named `test` and `it`; a module of several schemas or databases prefixes them (`hr-test`,
-`adventureworks-it`). `heads-of-governments-persistence`, on SQLite, has `test` only.
+`adventureworks-it`). `heads-of-governments-persistence` and `imdb-non-commercial-datasets-persistence`, on SQLite,
+have `test` only.
 
 ## Providers
 
@@ -60,6 +62,7 @@ it.
 | Project | Providers | Profiles |
 |---|---|---|
 | `heads-of-governments-persistence` | Hibernate ORM | none; `persistence.xml` names it |
+| `imdb-non-commercial-datasets-persistence` | Hibernate ORM | none; `persistence.xml` names it |
 | `mysql-sakila-persistence` | Hibernate ORM and EclipseLink | `jakartaee-11-hibernate-orm`, `jakartaee-11-eclipselink` (`-weaving`) |
 | `oracle-sample-schemas-persistence` | Hibernate ORM and EclipseLink | `jakartaee-11-hibernate-orm`, `jakartaee-11-eclipselink` (`-weaving`) |
 | `postgresql-demodb-persistence` | Hibernate ORM only | none; the property's default |
